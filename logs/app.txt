@@ -1,0 +1,23 @@
+=== 日志系统初始化成功: 2026-03-18T01:10:38+08:00 ===
+{"level":"INFO","ts":"2026-03-18T01:10:38.141+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功1"}
+{"level":"INFO","ts":"2026-03-18T01:10:38.141+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功2"}
+{"level":"DEBUG","ts":"2026-03-18T01:10:52.012+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0012532,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:27.913+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0006215,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:28.250+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0006287,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:28.598+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0005911,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:28.936+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0007362,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:29.264+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0005668,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:29.588+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0013983,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:29.876+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0006807,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:30.213+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0008675,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:30.535+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0005584,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:30.931+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0006502,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:31.268+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.00059,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+{"level":"DEBUG","ts":"2026-03-18T01:11:31.568+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.000716,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
+=== 日志系统初始化成功: 2026-03-18T02:17:48+08:00 ===
+{"level":"INFO","ts":"2026-03-18T02:17:48.037+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功1"}
+{"level":"INFO","ts":"2026-03-18T02:17:48.037+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功2"}
+=== 日志系统初始化成功: 2026-03-18T02:18:39+08:00 ===
+{"level":"INFO","ts":"2026-03-18T02:18:39.521+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功1"}
+{"level":"INFO","ts":"2026-03-18T02:18:39.521+0800","caller":"container/Provide.go:19","msg":"日志系统初始化成功2"}
+{"level":"DEBUG","ts":"2026-03-18T02:18:43.971+0800","caller":"repositories/UserRepository.go:40","msg":"trace","elapsed":0.0023922,"rows":1,"sql":"SELECT * FROM `user_basic` WHERE email = '123' AND `user_basic`.`deleted_at` IS NULL ORDER BY `user_basic`.`id` LIMIT 1"}
