@@ -6,12 +6,12 @@ import (
 	"strconv"
 	"time"
 
-	"go_web_test/auth"
-	"go_web_test/exceptions"
-	initconfig "go_web_test/initConfig"
-	"go_web_test/middlewares"
-	"go_web_test/repositories"
-	"go_web_test/services"
+	"go_gin_web_test/auth"
+	"go_gin_web_test/exceptions"
+	initconfig "go_gin_web_test/initConfig"
+	"go_gin_web_test/middlewares"
+	"go_gin_web_test/repositories"
+	"go_gin_web_test/services"
 
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"

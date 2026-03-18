@@ -2,8 +2,8 @@ package container
 
 import (
 	"context"
-	apptypes "go_web_test/appTypes"
-	initconfig "go_web_test/initConfig"
+	apptypes "go_gin_web_test/appTypes"
+	initconfig "go_gin_web_test/initConfig"
 	"log"
 	"os"
 	"strconv"

@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"go_web_test/i18n"
+	"go_gin_web_test/i18n"
 
 	"github.com/go-playground/validator/v10"
 )

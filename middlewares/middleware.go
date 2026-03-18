@@ -3,8 +3,8 @@ package middlewares
 import (
 	"context"
 	"encoding/json"
-	"go_web_test/auth"
-	"go_web_test/services"
+	"go_gin_web_test/auth"
+	"go_gin_web_test/services"
 	"log"
 	"net/http"
 	"runtime/debug"

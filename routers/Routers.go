@@ -1,11 +1,11 @@
 package routers
 
 import (
-	"go_web_test/container"
-	"go_web_test/controllers"
-	initconfig "go_web_test/initConfig"
-	"go_web_test/middlewares"
-	"go_web_test/validator"
+	"go_gin_web_test/container"
+	"go_gin_web_test/controllers"
+	initconfig "go_gin_web_test/initConfig"
+	"go_gin_web_test/middlewares"
+	"go_gin_web_test/validator"
 	"net/http"
 
 	"github.com/gorilla/mux"

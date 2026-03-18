@@ -1,11 +1,11 @@
 package container
 
 import (
-	apptypes "go_web_test/appTypes"
-	"go_web_test/controllers"
-	initconfig "go_web_test/initConfig"
-	"go_web_test/repositories"
-	"go_web_test/services"
+	apptypes "go_gin_web_test/appTypes"
+	"go_gin_web_test/controllers"
+	initconfig "go_gin_web_test/initConfig"
+	"go_gin_web_test/repositories"
+	"go_gin_web_test/services"
 )
 
 type Container struct {

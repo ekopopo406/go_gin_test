@@ -3,8 +3,8 @@ package repositories
 import (
 	"errors"
 	"fmt"
-	apptypes "go_web_test/appTypes"
-	"go_web_test/models"
+	apptypes "go_gin_web_test/appTypes"
+	"go_gin_web_test/models"
 
 	"gorm.io/gorm"
 )

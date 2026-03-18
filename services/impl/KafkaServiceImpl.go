@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 
-	apptypes "go_web_test/appTypes"
-	"go_web_test/services"
+	apptypes "go_gin_web_test/appTypes"
+	"go_gin_web_test/services"
 	"log"
 
 	"github.com/twmb/franz-go/pkg/kgo"

@@ -2,7 +2,7 @@ package services
 
 import (
 	"context"
-	"go_web_test/auth"
+	"go_gin_web_test/auth"
 	"time"
 )
 

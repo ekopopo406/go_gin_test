@@ -2,7 +2,7 @@ package initconfig
 
 import (
 	"fmt"
-	apptypes "go_web_test/appTypes"
+	apptypes "go_gin_web_test/appTypes"
 	"log"
 	"os"
 	"path/filepath"

@@ -3,9 +3,9 @@ package impl
 import (
 	"context"
 	"errors"
-	"go_web_test/models"
-	"go_web_test/repositories"
-	"go_web_test/services"
+	"go_gin_web_test/models"
+	"go_gin_web_test/repositories"
+	"go_gin_web_test/services"
 
 	"golang.org/x/crypto/bcrypt"
 )

@@ -3,10 +3,10 @@ package main
 import (
 	"flag"
 	"fmt"
-	"go_web_test/container"
-	"go_web_test/i18n"
-	initconfig "go_web_test/initConfig"
-	"go_web_test/routers"
+	"go_gin_web_test/container"
+	"go_gin_web_test/i18n"
+	initconfig "go_gin_web_test/initConfig"
+	"go_gin_web_test/routers"
 	"log"
 	"net/http"
 )

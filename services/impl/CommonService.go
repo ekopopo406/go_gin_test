@@ -3,7 +3,7 @@ package impl
 import (
 	"context"
 	"crypto/rand"
-	"go_web_test/services"
+	"go_gin_web_test/services"
 	"math/big"
 	"time"
 )

@@ -3,12 +3,12 @@ package controllers
 import (
 	"encoding/json"
 	"errors"
-	"go_web_test/auth"
-	"go_web_test/exceptions"
-	"go_web_test/i18n"
-	"go_web_test/middlewares"
-	"go_web_test/services"
-	"go_web_test/validator"
+	"go_gin_web_test/auth"
+	"go_gin_web_test/exceptions"
+	"go_gin_web_test/i18n"
+	"go_gin_web_test/middlewares"
+	"go_gin_web_test/services"
+	"go_gin_web_test/validator"
 	"net/http"
 )
 

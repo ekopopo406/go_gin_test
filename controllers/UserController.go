@@ -3,11 +3,11 @@ package controllers
 import (
 	"context"
 	"encoding/json"
-	"go_web_test/i18n"
-	"go_web_test/middlewares"
-	"go_web_test/models"
-	"go_web_test/services"
-	"go_web_test/validator"
+	"go_gin_web_test/i18n"
+	"go_gin_web_test/middlewares"
+	"go_gin_web_test/models"
+	"go_gin_web_test/services"
+	"go_gin_web_test/validator"
 	"net/http"
 	"strconv"
 

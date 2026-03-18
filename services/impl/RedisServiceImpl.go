@@ -3,8 +3,8 @@ package impl
 import (
 	"context"
 	"fmt"
-	apptypes "go_web_test/appTypes"
-	"go_web_test/services"
+	apptypes "go_gin_web_test/appTypes"
+	"go_gin_web_test/services"
 	"reflect"
 	"strconv"
 	"time"

@@ -1,4 +1,4 @@
-module go_web_test
+module go_gin_web_test
 
 go 1.25.0
 
